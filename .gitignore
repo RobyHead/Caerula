@@ -5,7 +5,7 @@
 *.slo
 *.lo
 *.o
-*.obj
+# *.obj intentionally NOT ignored: 3D .obj assets are tracked through Git LFS
 
 # Precompiled Headers
 *.gch
@@ -53,13 +53,9 @@ Plugins/**/Binaries/*
 
 # Builds
 Build/*
-
-# Whitelist PakBlacklist-<BuildConfiguration>.txt files
 !Build/*/
 Build/*/**
 !Build/*/PakBlacklist*.txt
-
-# Don't ignore icon files in Build
 !Build/**/*.ico
 
 # Built data for maps
@@ -74,3 +70,8 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# IDE / OS
+.idea/
+Thumbs.db
+.DS_Store
