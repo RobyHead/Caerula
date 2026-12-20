@@ -409,7 +409,7 @@
       alert("请先新建地图。");
       return;
     }
-    var name = prompt("导出文件名", "Level0.csv");
+    var name = prompt("导出文件名", "Map_");
     if (name == null) return;
     if (!/\.csv$/i.test(name)) name += ".csv";
 
